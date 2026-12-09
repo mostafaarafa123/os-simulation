@@ -75,8 +75,7 @@ def to_command(text, intent):
             return f"alloc {pid.group(1)} {size[0]}"
         return f"alloc {numbers[0]} {numbers[1]}" if len(numbers) >= 2 else None
     if intent == "run":
-        for word, algo in [("round robin", "RR"), ("srtf", "SRTF"), ("sjf", "SJF"), ("rr", "RR"),
-                           ("priority", "PRIORITY")]:
+        for word, algo in [("round robin", "RR"), ("sjf", "SJF"), ("rr", "RR")]:
             if re.search(rf"\b{word}\b", low):
                 return f"run {algo} {numbers[0]}" if algo == "RR" and numbers else f"run {algo}"
         return "run FCFS"

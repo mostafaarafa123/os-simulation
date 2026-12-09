@@ -2,7 +2,7 @@
 
 TODO list (from the project plan):
   [ ] Scheduler(Service) with a ready queue of Process objects
-  [ ] FCFS, SJF (non-preemptive and preemptive), Round Robin (configurable quantum), Priority
+  [ ] FCFS, SJF (non-preemptive) and Round Robin (configurable quantum) - only these three
   [ ] Calculate waiting time and turnaround time per process, plus the averages
   [ ] Gantt chart and a comparison table of all algorithms on the same workload
   [ ] Run processes as real threads so several are active at once

@@ -23,7 +23,9 @@ For a full step-by-step guide per member (with starter code), see `docs/TEAM_GUI
 | `list_processes()` | `kernel.list_processes()` |
 | `kill(pid)` | anything; `fail` if there is no such pid |
 | `run(algorithm, quantum)` | `{"gantt": [{"pid": 1, "start": 0, "end": 2}, ...], "processes": [{"pid", "name", "waiting_time", "turnaround_time"}, ...], "avg_waiting": 6.0, "avg_turnaround": 11.3}` |
-| `compare(quantum)` | `{"FCFS": {"avg_waiting": 8.7, "avg_turnaround": 15.2}, "SJF": {...}, ...}` |
+| `compare(quantum)` | `{"FCFS": {"avg_waiting": 8.7, "avg_turnaround": 15.2}, "SJF": {...}, "RR": {...}, "SJF_AI": {...}}` |
+
+Algorithms: only `FCFS`, `SJF` (non-preemptive), `RR` (with `quantum`), plus `SJF_AI` (AI bonus). Use these exact names.
 
 ## Member 2: sync
 | call | answer `data` |

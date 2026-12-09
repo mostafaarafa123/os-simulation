@@ -93,7 +93,7 @@ class OSShell(cmd.Cmd):
             self.out(f"created process {p[0]}: {self.last['data']}")
 
     def do_run(self, line):
-        """run [algorithm] [quantum]   run the scheduler, e.g. run RR 2  (FCFS SJF SRTF RR PRIORITY SJF_AI)"""
+        """run [algorithm] [quantum]   run the scheduler, e.g. run RR 2  (FCFS SJF RR SJF_AI)"""
         p = shlex.split(line)
         algo = p[0].upper() if p else "FCFS"
         quantum = int(p[1]) if len(p) > 1 else 2

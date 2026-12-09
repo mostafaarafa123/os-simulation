@@ -45,6 +45,8 @@ tests/test_ui.py      التستات
 
 ## 5. البيانات الوهمية (`ui/mock_services.py`)
 6 كلاسات (`FakeScheduler` و`FakeMemory` و...) بنفس أسماء الـ calls ونفس شكل الإجابة، بس الأرقام متألفة (الـ scheduler دايماً FCFS والميموري دايماً first fit).
+
+الـ scheduler فيه 3 خوارزميات بس: `FCFS` و`SJF` و`RR` (بالـ quantum)، وزيادة عليهم `SJF_AI` بتاعة الـ AI. الأسماء دي في `ALGORITHMS` في `ui/common.py`.
 ```
 py -m ui.demo          GUI على بيانات وهمية
 py -m ui.demo --cli    CLI على بيانات وهمية

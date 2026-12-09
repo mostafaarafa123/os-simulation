@@ -14,7 +14,7 @@ SYSCALLS = {
     # Member 1 - CPU Scheduling + AI
     "scheduler": {
         "create_process": "name, burst_time, priority=0, arrival_time=0, memory_needed=0 -> pid",
-        "run": "algorithm ('FCFS'|'SJF'|'SRTF'|'RR'|'PRIORITY'|'SJF_AI'), quantum=2 -> gantt + stats",
+        "run": "algorithm ('FCFS'|'SJF'|'RR'|'SJF_AI'), quantum=2 -> gantt + stats",
         "kill": "pid",
         "list_processes": "-> list of PCB dicts",
         "compare": "-> comparison table of all algorithms on the same workload",

@@ -5,7 +5,7 @@
 # kernel/syscalls.py. If a teammate changes a name in their service, change it
 # here too (this is the only place in ui/ that has them).
 # ---------------------------------------------------------------------------
-ALGORITHMS = ["FCFS", "SJF", "SRTF", "RR", "PRIORITY", "SJF_AI"]   # TODO Member 1: must match scheduler.run(algorithm=...)
+ALGORITHMS = ["FCFS", "SJF", "RR", "SJF_AI"]   # TODO Member 1: must match scheduler.run(algorithm=...)
 SYNC_DEMOS = ["race", "race_locked", "producer_consumer",            # TODO Member 2: must match sync.run_demo(name=...)
               "readers_writers", "deadlock", "deadlock_prevented"]
 MEMORY_STRATEGIES = ["first", "best", "worst"]                       # TODO Member 4: must match memory.allocate(strategy=...)

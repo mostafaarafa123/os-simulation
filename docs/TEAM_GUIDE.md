@@ -253,7 +253,7 @@ to use, starter code, the AI part, and how to check it.
 
 **What to build**
 - [ ] `create_process`, `list_processes`, `kill`
-- [ ] Algorithms: FCFS, SJF (non-preemptive), SRTF (= preemptive SJF), RR (with `quantum`), PRIORITY, and SJF_AI
+- [ ] Algorithms (only these three): FCFS, SJF (non-preemptive), RR (with `quantum`), plus SJF_AI for the AI bonus
 - [ ] Waiting time and turnaround time per process + averages
 - [ ] Gantt chart data + `compare` table of all algorithms on the same processes
 - [ ] (Plan) processes run as threads; Phase 2: a process only gets READY after it gets memory
@@ -267,10 +267,10 @@ to use, starter code, the AI part, and how to check it.
 | `list_processes()` | `ok(self.kernel.list_processes())` |
 | `kill(pid)` | `ok({"pid": 3, "state": "TERMINATED"})` / `fail("no process with pid 3")` |
 | `run(algorithm="FCFS", quantum=2)` | `ok({"gantt": [{"pid": 1, "start": 0, "end": 2}, ...], "processes": [{"pid": 1, "name": "a", "waiting_time": 0, "turnaround_time": 5}, ...], "avg_waiting": 6.0, "avg_turnaround": 11.3})` |
-| `compare(quantum=2)` | `ok({"FCFS": {"avg_waiting": 8.7, "avg_turnaround": 15.2}, "SJF": {...}, "SRTF": {...}, "RR": {...}, "PRIORITY": {...}, "SJF_AI": {...}})` |
+| `compare(quantum=2)` | `ok({"FCFS": {"avg_waiting": 8.7, "avg_turnaround": 15.2}, "SJF": {...}, "RR": {...}, "SJF_AI": {...}})` |
 | `ai_compare()` | `ok({"metric": "avg waiting time", "off": 6.5, "on": 4.2})` |
 
-`algorithm` names must be exactly: `FCFS, SJF, SRTF, RR, PRIORITY, SJF_AI`
+`algorithm` names must be exactly: `FCFS, SJF, RR, SJF_AI`
 (the GUI drop-down list is in `ui/common.py` line 8; tell Member 7 if you change one).
 For RR, the Gantt list has one entry per time slice (same pid can appear many times).
 
@@ -324,8 +324,8 @@ def fcfs(self, procs):
     return gantt, rows
 
 def run(self, algorithm="FCFS", quantum=2):
-    algos = {"FCFS": self.fcfs, "SJF": self.sjf, "SRTF": self.srtf,
-             "RR": lambda ps: self.rr(ps, quantum), "PRIORITY": self.priority, "SJF_AI": self.sjf_ai}
+    algos = {"FCFS": self.fcfs, "SJF": self.sjf,
+             "RR": lambda ps: self.rr(ps, quantum), "SJF_AI": self.sjf_ai}
     if algorithm not in algos:
         return fail(f"unknown algorithm {algorithm}")
     procs = [p for p in self.ready_queue if p.state != State.TERMINATED]

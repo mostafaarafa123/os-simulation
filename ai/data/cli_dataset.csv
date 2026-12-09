@@ -49,13 +49,13 @@ create a process called shell with burst 143,new,synthetic,train
 what processes are running,ps,synthetic,train
 read messages of 475,recv,synthetic,train
 remove file docs,rm,synthetic,train
-eexecute srtf scheduling,run,synthetic,train
+eexecute sjf scheduling,run,synthetic,train
 send hello to pid 283,send,synthetic,train
 how is the system doing,status,synthetic,train
 make a new file a.txt,touch,synthetic,train
 give process 3 221 kb of memory,alloc,synthetic,train
 print file eport.md,cat,synthetic,train
-show comparison of fcfs sjf rr priority,compare,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
 coyp photos to docs,cp,synthetic,train
 simulate a race ocndition,demo,synthetic,train
 list io devices,devices,synthetic,train
@@ -270,7 +270,7 @@ overview of all services,status,synthetic,train
 touch a.txt,touch,synthetic,train
 give process 9 421 kb of memory,alloc,synthetic,train
 display what is inside notes.txt,cat,synthetic,train
-show comparison of fcfs sjf rr priority,compare,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
 duplicate a.txt as report.md,cp,synthetic,train
 demo producer consumer,demo,synthetic,train
 is the printer free,devices,synthetic,train
@@ -318,13 +318,13 @@ add process shell 69,new,synthetic,train
 process list,ps,synthetic,train
 read messages of 430,recv,synthetic,train
 delete docs,rm,synthetic,train
-chedule the processes using srtf,run,synthetic,train
+chedule the processes using sjf,run,synthetic,train
 tell process 43 hello,send,synthetic,train
 how is the system doing,status,synthetic,train
 make a new file docs,touch,synthetic,train
 give process 3 189 kb of memory,alloc,synthetic,train
 display what is inside docs,cat,synthetic,train
-show comparison of fcfs sjf rr priority,compare,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
 make a copy of report.md called report.md,cp,synthetic,train
 show readers writers,demo,synthetic,train
 is the printer fee,devices,synthetic,train
@@ -345,7 +345,7 @@ create a process called music with burst 319,new,synthetic,train
 process list,ps,synthetic,train
 check inbox of pid 370,recv,synthetic,train
 get rid of the file docs,rm,synthetic,train
-use srtf algorithm,run,synthetic,train
+use sjf algorithm,run,synthetic,train
 message process 448 from 7,send,synthetic,train
 statuus,status,synthetic,train
 new empty file photos,touch,synthetic,train
@@ -405,7 +405,7 @@ overview of all services,status,synthetic,train
 make a new fie notes.txt,touch,synthetic,train
 assign 400 kb ram to process 6,alloc,synthetic,train
 show the content of photos,cat,synthetic,train
-show comparison of fcfs sjf rr priority,compare,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
 copy report.md to data/log.txt,cp,synthetic,train
 run the race locked demo,demo,synthetic,train
 is the printer free,devices,synthetic,train
@@ -486,7 +486,7 @@ show the dashboard,status,synthetic,train
 make a new file data/log.txt,touch,synthetic,train
 alocate 430 kb to process 6,alloc,synthetic,train
 print filedata/log.txt,cat,synthetic,train
-show comparison of fcfs sjf rr priority,compare,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
 cp data/log.txt a.txt,cp,synthetic,train
 demo producer consumer,demo,synthetic,train
 show devices,devices,synthetic,train
@@ -540,7 +540,7 @@ status,status,synthetic,train
 touch rport.md,touch,synthetic,train
 alloc 6 480,alloc,synthetic,train
 print file notes.txt,cat,synthetic,train
-show comparison of fcfs sjf rr priority,compare,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
 make a copy of report.m dcalled photos,cp,synthetic,train
 run the deadlock prevented demo,demo,synthetic,train
 list io devices,devices,synthetic,train
@@ -728,7 +728,7 @@ show the dashboard,status,synthetic,train
 new empty file photos,touch,synthetic,train
 alloc 5 144,alloc,synthetic,train
 read file a.txt,cat,synthetic,train
-show comparison of fcfs sjf rr priority,compare,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
 make a copy of report.md called docs,cp,synthetic,train
 show a deadlock,demo,synthetic,train
 is the printer free,devices,synthetic,train
@@ -776,7 +776,7 @@ add process music 173,new,synthetic,train
 process list,ps,synthetic,train
 recv 195,recv,synthetic,train
 remove file notes.txt,rm,synthetic,train
-run srtf,run,synthetic,train
+run sjf,run,synthetic,train
 send a messaeg from 1 to 392,send,synthetic,train
 overview of all services,status,synthetic,train
 make a new file a.txt,touch,synthetic,train
@@ -863,7 +863,7 @@ system status,status,synthetic,train
 new empty file a.txt,touch,synthetic,train
 assign 238 kb ram to process 8,alloc,synthetic,train
 cat notes.txt,cat,synthetic,train
-show comparison of fcfs sjf rr priority,compare,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
 copy the file report.md into data/log.txt,cp,synthetic,train
 simulatea race condition,demo,synthetic,train
 which devices are busy,devices,synthetic,train
@@ -884,7 +884,7 @@ start a enw process game,new,synthetic,train
 show me all the processes,ps,synthetic,train
 check inbox of pid 347,recv,synthetic,train
 delete ntes.txt,rm,synthetic,train
-use  priority algorithm,run,synthetic,train
+use  rr algorithm,run,synthetic,train
 send 6 488 hello,send,synthetic,train
 status,status,synthetic,train
 touch photos,touch,synthetic,train
@@ -965,13 +965,13 @@ strt a new process compiler,new,synthetic,train
 process list,ps,synthetic,train
 receive messages fr process 14,recv,synthetic,train
 get rid of the file photos,rm,synthetic,train
-schedule the processes usng srtf,run,synthetic,train
+schedule the processes usng sjf,run,synthetic,train
 send 8 221 hello,send,synthetic,train
 show the dashboard,status,synthetic,train
 create file data/log.txt,touch,synthetic,train
 give process 2 153 kb of memory,alloc,synthetic,train
 show the content of data/log.txt,cat,synthetic,train
-show comparison of fcfs sjf rr priority,compare,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
 copy the file docs into docs,cp,synthetic,train
 show a deadlock,demo,synthetic,train
 device status,devices,synthetic,train
@@ -1052,7 +1052,7 @@ status,status,synthetic,train
 new empty file report.md,touch,synthetic,train
 assign 449 kb ram to rpocess 6,alloc,synthetic,train
 prnit file docs,cat,synthetic,train
-show comparison of fcfs sjf rr priority,compare,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
 make a copy of report.md called notes.txt,cp,synthetic,train
 show readers writers,demo,synthetic,train
 list io devices,devices,synthetic,train
@@ -1106,7 +1106,7 @@ oevrview of all services,status,synthetic,train
 make a new file notes.txt,touch,synthetic,train
 give process 8 345 kb of memory,alloc,synthetic,train
 print file data/log.txt,cat,synthetic,train
-show comparison of fcfs sjf rr priority,compare,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
 cp photos data/log.txt,cp,synthetic,train
 show reaers writers,demo,synthetic,train
 which devices are busy,devices,synthetic,train
@@ -1214,7 +1214,7 @@ health check,status,synthetic,train
 create file notes.txt,touch,synthetic,train
 reserve 204 memory for pid 5,alloc,synthetic,train
 oppen a.txt,cat,synthetic,train
-show comparison of fcfs sjf rr priority,compare,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
 cp a.txt a.txt,cp,synthetic,train
 sync demo producer consumer,demo,synthetic,train
 list io devices,devices,synthetic,train
@@ -1235,13 +1235,13 @@ create a process called game with burst 165,new,synthetic,train
 ps,ps,synthetic,train
 receive messages for process 162,recv,synthetic,train
 get rid of the file a.txt,rm,synthetic,train
-schedle the processes using priority,run,synthetic,train
+schedle the processes using rr,run,synthetic,train
 send hello to pid 143,send,synthetic,train
 healthc heck,status,synthetic,train
 touch report.md,touch,synthetic,train
 assign 60 kb ram to process 2,alloc,synthetic,train
 open docs,cat,synthetic,train
-show comparison of fcfs sjf rr priority,compare,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
 duplicate report.md as odcs,cp,synthetic,train
 show a deadlock,demo,synthetic,train
 list io devices,devices,synthetic,train
@@ -1289,7 +1289,7 @@ spawn process compiler with burst time 324,new,synthetic,train
 show running pograms,ps,synthetic,train
 read messages of 322,recv,synthetic,train
 delete report.md,rm,synthetic,train
-execut epriority scheduling,run,synthetic,train
+execut err scheduling,run,synthetic,train
 message process 141 from 8,send,synthetic,train
 overview of all services,status,synthetic,train
 new empty fil notes.txt,touch,synthetic,train
@@ -1370,13 +1370,13 @@ make a process named browser that needs 385 time units,new,synthetic,train
 show processes,ps,synthetic,train
 receive messages for process 85,recv,synthetic,train
 get rid of the file notes.txt,rm,synthetic,train
-use srtf algorithm,run,synthetic,train
+use sjf algorithm,run,synthetic,train
 send hell to pid 37,send,synthetic,train
 how is the system doing,status,synthetic,train
 touch report.md,touch,synthetic,train
 alloc 4 392,alloc,synthetic,train
 cat notes.txt,cat,synthetic,train
-show comparison of fcfs sjf rr priority,compare,synthetic,train
+show comparison of fcfs sjf rr,compare,synthetic,train
 copy photos to report.md,cp,synthetic,train
 simulate  race condition,demo,synthetic,train
 is the printer freee,devices,synthetic,train

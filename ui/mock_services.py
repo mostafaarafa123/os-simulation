@@ -69,7 +69,7 @@ class FakeScheduler(Service):
         return ok({"FCFS": {"avg_waiting": 8.7, "avg_turnaround": 15.2},     # made-up numbers
                    "SJF": {"avg_waiting": 5.3, "avg_turnaround": 11.8},
                    "RR": {"avg_waiting": 9.1, "avg_turnaround": 15.6},
-                   "PRIORITY": {"avg_waiting": 7.0, "avg_turnaround": 13.5}})
+                   "SJF_AI": {"avg_waiting": 4.6, "avg_turnaround": 11.1}})
 
 
 # FAKE DATA - the real one is services/sync/sync.py (TODO Member 2). The demo texts below are made up.
