@@ -5,6 +5,8 @@ start with `python -m ui.demo`). To work with your real service, your system cal
 must use these names and return these shapes. If unsure, copy the shape from
 `ui/mock_services.py`.
 
+For a full step-by-step guide per member (with starter code), see `docs/TEAM_GUIDE.md`.
+
 ## Rules for everyone
 - Return `ok(data)` or `fail("message for the user")`. The GUI shows the fail message in red.
 - No `print`, use `self.log`. A call should finish in a few seconds.

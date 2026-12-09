@@ -3,6 +3,9 @@
 A small kernel in the middle connects everything. Each service lives in its own
 folder and each member owns exactly one folder, so nobody edits someone else's files.
 
+**Team members 1-6: start with [docs/TEAM_GUIDE.md](docs/TEAM_GUIDE.md)**. It says exactly
+what you build, which shared code to use, and how to check it in the GUI and CLI.
+
 ## Run
 
 ```bash
